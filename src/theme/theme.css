@@ -1,0 +1,65 @@
+/*
+ * GLOBAL THEME: the one place to change how the whole site looks.
+ *
+ * Every component uses these names (bg-primary, text-ink, rounded-card...),
+ * never raw colors. Change a value here and it updates everywhere.
+ * To swap a typeface, change the font import in ./fonts.ts.
+ */
+@theme static {
+  /* Brand colors */
+  --color-primary: #eca3ae; /* main buttons */
+  --color-primary-hover: #e58c9a;
+  --color-accent: #ffe27b; /* community button */
+  --color-accent-hover: #f9d558;
+  --color-secondary: #dde2eb; /* quiet buttons */
+  --color-secondary-hover: #cbd3e1;
+  --color-outline: #ffc0eb; /* search box border */
+  --color-focus: #8a4b73; /* keyboard focus ring */
+
+  /* Text */
+  --color-ink: #000000;
+  --color-ink-soft: #585656;
+  --color-ink-muted: #6f6f6f;
+
+  /* Surfaces */
+  --color-page: #ffffff;
+  --color-surface: #f9f9f9;
+  --color-surface-row: #e0e3ec; /* resource rows */
+  --color-surface-footer: #fff8f8;
+  --color-surface-media: #d9d9d9; /* video placeholder */
+  --color-line: #d7d7d7;
+  --color-line-strong: #404040;
+  --color-danger: #a3263a;
+
+  /* One tint per stage of motherhood */
+  --color-stage-couple: #e1e7ef;
+  --color-stage-mother: #eadfe5;
+  --color-stage-expecting: #f2e7e5;
+  --color-stage-baby: #e9e9de;
+  --color-stage-toddler: #dce7e3;
+  --color-stage-preschool: #f2e7e1;
+  --color-stage-child: #eee9de;
+  --color-stage-preteen: #eadfdd;
+  --color-stage-teen: #d9e6e6;
+  --color-stage-adult: #ece9f2;
+
+  /* Typography: sizes scale smoothly from phone to desktop */
+  --font-heading: var(--font-playfair), Georgia, serif;
+  --font-body: var(--font-raleway), system-ui, sans-serif;
+  --text-display: clamp(2.25rem, 1.55rem + 2.6vw, 4rem);
+  --text-display--line-height: 1.15;
+  --text-title: clamp(1.75rem, 1.35rem + 1.5vw, 3rem);
+  --text-title--line-height: 1.2;
+  --text-subtitle: clamp(1.375rem, 1.2rem + 0.7vw, 2rem);
+  --text-subtitle--line-height: 1.3;
+  --text-lead: clamp(1.125rem, 0.85rem + 1.2vw, 2.25rem);
+  --text-lead--line-height: 1.35;
+  --text-copy: clamp(1.0625rem, 0.97rem + 0.4vw, 1.5rem);
+  --text-copy--line-height: 1.5;
+
+  /* Shape and layout */
+  --radius-card: 1.875rem;
+  --radius-menu: 1.25rem;
+  --container-site: 108rem;
+  --container-content: 96rem;
+}
