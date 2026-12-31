@@ -1,17 +1,16 @@
 import Image from "next/image";
 import { ButtonLink } from "@/components/atoms/Button";
-import { Heading } from "@/components/atoms/Heading";
 
 export function HeroSection() {
   return (
     <section className="relative mx-auto max-w-site overflow-hidden lg:aspect-1728/1060">
-      <div className="relative z-10 px-5 pt-12 sm:px-8 lg:pt-[7%] lg:pl-[5%]">
-        <Heading level={1} size="display">
-          <span className="block">Formando Corazones</span>{" "}
+      <div className="frelative z-10 px-5 pt-12 sm:px-8 lg:pt-[7%] lg:pl-[5%]">
+        <h1 className="font-heading font-semibold text-4xl lg:text-6xl">
+        <span className="block">Formando Corazones</span>{" "}
           <span className="block">Edificando Hogares</span>{" "}
           <span className="block">Preparando Generaciones</span>
-        </Heading>
-        <ButtonLink href="/recursos" className="mt-8 lg:mt-[4.5%]">
+        </h1>
+        <ButtonLink href="/recursos" className="mt-6  lg:mt-[4.5%] ">
           Ver Recursos
         </ButtonLink>
       </div>

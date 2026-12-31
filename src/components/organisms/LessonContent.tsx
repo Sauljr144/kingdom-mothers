@@ -15,7 +15,7 @@ export function LessonContent({ lesson, stage }: { lesson: Lesson; stage: Stage 
       <VideoPlayer title={lesson.title} />
 
       <div className="mt-10 flex flex-col justify-between gap-3 lg:mt-28 lg:flex-row lg:items-start">
-        <Heading>{lesson.title}</Heading>
+        <h2 className="font-heading font-semibold text-4xl lg:text-5xl">{lesson.title}</h2>
         <LessonActions lesson={lesson} />
       </div>
 

@@ -5,7 +5,7 @@ import { FaFileDownload, FaShareAlt } from "react-icons/fa";
 import type { Lesson } from "@/types/content";
 
 const actionClasses =
-  "inline-flex min-h-11 items-center gap-2 rounded-card px-3 text-lg font-semibold hover:bg-secondary lg:text-2xl";
+  "flex items-center gap-2 rounded-card px-5 py-3 text-lg font-semibold hover:bg-secondary";
 
 function lessonAsText({ title, purpose, keyPassage, keyPoints }: Lesson) {
   return [

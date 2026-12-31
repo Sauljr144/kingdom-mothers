@@ -10,8 +10,8 @@ export function ResourceRow({ resource }: { resource: Resource }) {
   const Icon = icons[resource.type];
   return (
     <details className="group rounded-card bg-surface-row">
-      <summary className="flex min-h-20 cursor-pointer list-none items-center gap-4 rounded-card px-6 py-5 text-lg font-semibold lg:min-h-24 lg:gap-6 lg:px-10 lg:text-2xl [&::-webkit-details-marker]:hidden">
-        <Icon aria-hidden className="size-6 shrink-0 lg:size-8" />
+      <summary className="flex min-h-20 cursor-pointer list-none items-center gap-4 rounded px-5 py-5 text-sm font-medium lg:min-h-24 lg:gap-6 lg:px-10 lg:text-2xl [&::-webkit-details-marker]:hidden">
+        <Icon aria-hidden className="size-6 shrink-0 " />
         <span className="flex-1">{resource.title}</span>
         <FaChevronDown
           aria-hidden

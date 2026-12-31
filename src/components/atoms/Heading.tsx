@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 
 const sizes = {
-  display: "text-display",
-  title: "text-title",
+  display: "text-3xl lg:text-5xl",
+  title: "text-2xl lg:text-4xl",
   subtitle: "text-subtitle",
 };
 
@@ -22,7 +22,7 @@ export function Heading({
   const Tag = `h${level}` as const;
   return (
     <Tag
-      className={`font-heading font-semibold text-balance ${sizes[size]} ${className}`}
+      className={`font-heading font-semibold ${sizes[size]} ${className}`}
     >
       {children}
     </Tag>

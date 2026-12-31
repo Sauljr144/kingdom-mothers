@@ -33,7 +33,7 @@ export default async function StagePage({ params }: PageProps<"/guias/[stage]">)
         <Heading>
           {stage.name}: {stage.headline}
         </Heading>
-        <div className="mt-6 space-y-6 font-heading text-copy lg:text-[clamp(1.25rem,0.6rem+1.3vw,2rem)]">
+        <div className="mt-6 space-y-6 font-medium text-lg lg:text-xl">
           {stage.description.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}

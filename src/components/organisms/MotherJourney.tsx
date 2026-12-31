@@ -16,7 +16,7 @@ export function MotherJourney() {
       <Heading size="display" className="px-5 text-center">
         El Recorrido de una Madre
       </Heading>
-      <div className="mx-auto mt-8 w-full max-w-[74.5rem] px-4 lg:mt-12">
+      <div className="mx-auto mt-8 w-full max-w-298 px-4 lg:mt-12">
         <div className="relative aspect-1159/1685 overflow-hidden">
           {/* The file has wide empty margins; this frame crops to the painting. */}
           <div className="absolute top-[-2.55%] left-[-86.3%] h-[105.46%] w-[272.7%]">

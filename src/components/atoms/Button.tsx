@@ -12,7 +12,7 @@ interface ButtonStyle {
 }
 
 function buttonClasses(variant: keyof typeof variants, className = "") {
-  return `inline-flex min-h-12 items-center justify-center rounded-card px-8 py-3 text-center text-lg font-semibold transition-colors lg:text-2xl ${variants[variant]} ${className}`;
+  return `inline-flex min-h-12 items-center justify-center rounded-card px-8 py-4 text-center text-lg font-medium transition-colors lg:text-xl ${variants[variant]} ${className}`;
 }
 
 export function Button({

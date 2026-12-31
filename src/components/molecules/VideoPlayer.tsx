@@ -33,7 +33,7 @@ export function VideoPlayer({ title }: { title: string }) {
   return (
     <section
       aria-label={`Video: ${title}`}
-      className="relative mx-auto flex aspect-video w-full max-w-[88rem] flex-col overflow-hidden rounded-card bg-surface-media"
+      className="relative mx-auto flex aspect-video w-full max-w-353 flex-col overflow-hidden rounded-card bg-surface-media"
     >
       <button
         type="button"
@@ -44,7 +44,7 @@ export function VideoPlayer({ title }: { title: string }) {
         {isRunning ? (
           <span className="px-6 font-heading text-subtitle">Video de demostración</span>
         ) : (
-          <FaYoutube aria-hidden className="size-24 lg:size-56" />
+          <FaYoutube aria-hidden className="size-24 lg:size-28" />
         )}
       </button>
       {(isPlaying || seconds > 0) && (
